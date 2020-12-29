@@ -1,5 +1,3 @@
-### String analysis
-
 ```bash
 [ Backend route (Post Request) ]
 
