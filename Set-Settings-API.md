@@ -15,7 +15,7 @@ google_cv  <- google api cv
 ```bash
 [ Example ]
 
-curl -d "detections=1,2,3,4,5&google_key=******&google_cv=******" -X POST http://0.0.0.0:9005/save_settings
+curl -X POST http://0.0.0.0:9005/save_settings -d "detections=1,2,3,4,5&google_key=******&google_cv=******" 
 
 "Done"
 ```
