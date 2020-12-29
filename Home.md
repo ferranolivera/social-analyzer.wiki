@@ -6,6 +6,8 @@ This project contains API and Web App for analyzing & finding a person profile a
 ***
 Try me!
 
-* curl -X GET http://0.0.0.0:9005/get_settings
-* curl -d "detections=1,2,3,4,5&google_key=******&google_cv=******" -X POST http://0.0.0.0:9005/save_settings
-* curl -X POST http://0.0.0.0:9005/url -d "string=joe&option=WordInfo&uuid=12345678"
+```bash
+curl -X GET http://0.0.0.0:9005/get_settings
+curl -X POST http://0.0.0.0:9005/save_settings -d "detections=1,2,3,4,5&google_key=******&google_cv=******" 
+curl -X POST http://0.0.0.0:9005/url -d "string=joe&option=WordInfo&uuid=12345678"
+```
