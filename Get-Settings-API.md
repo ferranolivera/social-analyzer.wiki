@@ -1,5 +1,5 @@
 ```bash
-[ Backend route (Post Request) ]
+[ Backend route (GET Request) ]
 
 http://0.0.0.0:9005/get_settings
 ```
