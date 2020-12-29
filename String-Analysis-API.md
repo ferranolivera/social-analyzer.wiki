@@ -5,7 +5,7 @@ http://0.0.0.0:9005/url
 ```
 
 ```bash
-[ Parameters ]
+[ Input Parameters ]
 
 string <- a buffer
 option <- analysis option
@@ -13,19 +13,19 @@ uuid   <- any random letters or numbers value
 ```
 
 ```bash
-[ Options ]
+[ Input Options ]
 
-LookUps <- Interacts with google api (Needs an API key & CV)
-WordInfo <- Interacts with duckduckgo api
-MostCommon <- Finds all common words in a string, sort them by language
-SplitWordsByUpperCase <- Finds upper case words in a string and splits them
-SplitWordsByAlphabet <- Finds words start with Alphabet letters in a string and splits them
-ConvertNumbers <- Finds numbers in words and convert them into letters
-FindNumbers <- Finds all numbers in a string
-FindSymbols <- Finds all symbols in a string
-FindUserProflesFast <- Finds profiles with get requests based on detection table (fast)
-FindUserProflesSlow <- Finds profiles with webdriver based on detection table (slow)
-ShowUserProflesSlow <- Screenshot profiles with webdriver (slow)
+LookUps                <- Interacts with google api (Needs an API key & CV)
+WordInfo               <- Interacts with duckduckgo api
+MostCommon             <- Finds all common words in a string, sort them by language
+SplitWordsByUpperCase  <- Finds upper case words in a string and splits them
+SplitWordsByAlphabet   <- Finds words start with Alphabet letters in a string and splits them
+ConvertNumbers         <- Finds numbers in words and convert them into letters
+FindNumbers            <- Finds all numbers in a string
+FindSymbols            <- Finds all symbols in a string
+FindUserProflesFast    <- Finds profiles with get requests based on detection table (fast)
+FindUserProflesSlow    <- Finds profiles with webdriver based on detection table (slow)
+ShowUserProflesSlow    <- Screenshot profiles with webdriver (slow)
 FindUserProflesSpecial <- Finds profiles based on special detection table (slow & limited)
 ```
 
