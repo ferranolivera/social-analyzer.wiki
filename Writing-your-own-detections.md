@@ -143,4 +143,4 @@ E.g. a website returns "404 page not found!", a logic checks if "404 page not fo
 ```
 
 ### Testing Detections
-Detection are tested with my Dedicated Testing System called Macaws before and after pushing them to this GitHub (Some tests are Site Status, Name Checking, Similarity Checking & Alexa Metrics)
+Detection are tested with my Dedicated Testing System called Macaw before and after pushing them to this GitHub (Some tests are Site Status, Name Checking, Similarity Checking & Alexa Metrics)
