@@ -35,7 +35,7 @@ The detection structure is an array of items that returns true or false. Each va
 ]
 ```
 
-E.g. If a website did not have "page not found" then add 1 to the counter. If the website has "your name is:" then add 1 to the counter. This means that we have 2 out 2 items that are valid in the logic
+Example: If a website did not have "page not found" then add 1 to the counter. If the website has "your name is:" then add 1 to the counter. This means that we have 2 out 2 items that are valid in the logic
 
 ```json
 "detections": [
@@ -52,7 +52,7 @@ E.g. If a website did not have "page not found" then add 1 to the counter. If th
   ]
 ```
 
-E.g. The target website is https://example.ccc that has an option to view a publicly available profile (johndoe) by adding /p/johndoe. The result is a profile that does not include this string "page not found" and has your name is: johndoe
+Example: The target website is https://example.ccc that has an option to view a publicly available profile (johndoe) by adding /p/johndoe. The result is a profile that does not include this string "page not found" and has your name is: johndoe
 
 ```json
 [
@@ -108,7 +108,7 @@ You can add {username} to the detection item for more accuracy as the following
 
 An Optical Character Recognition (OCR) checks if a website screenshot contains the detection string or not
 
-E.g. a website return an image that contains "404 page not found!", all readable characters are retrieved by ocr. A logic checks if "page not found" in the output
+Example: A website returns an image that contains "404 page not found!", all readable characters are retrieved by OCR. A logic checks if "page not found" in the output
 
 ```json
 {
@@ -118,11 +118,11 @@ E.g. a website return an image that contains "404 page not found!", all readable
 }
 ```
 
-A normal detection checks if a website source contains the detection string or not (It's similar to going to a website and clicking view page source)
+A normal detection checks if a website source code contains the detection string or not (It's similar to going to a website and clicking view page source)
 
-You can also detect on source code like tags etc..
+You can also detect on some source code like tags etc..
 
-E.g. a website returns "404 page not found!", a logic checks if "404 page not found" in the source code or not
+Example: A website returns "404 page not found!", a logic checks if "404 page not found" in the source code or not
 
 ```json
 {
@@ -136,7 +136,7 @@ An advanced detection checks if the website contains the detection string or not
 
 You cannot detect on source code like tags, I will add this feature later on
 
-E.g. a website returns "404 page not found!", a logic checks if "404 page not found" in the inspected website or not
+Example: A website returns "404 page not found!", a logic checks if "404 page not found" in the inspected website or not
 
 ```json
 {
