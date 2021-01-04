@@ -57,7 +57,7 @@ E.g. The target website is https://example.ccc that has an option to view a publ
 ```json
 [
   {
-    "url": "https://example.com/p/{username}",
+    "url": "https://example.ccc/p/{username}",
     "detections": [
       {
         "return": "false",
@@ -83,7 +83,7 @@ You can add {username} to the detection item for more accuracy as the following
 ```json
 [
   {
-    "url": "https://example.com/p/{username}",
+    "url": "https://example.ccc/p/{username}",
     "detections": [
       {
         "return": "false",
