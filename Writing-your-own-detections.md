@@ -120,6 +120,8 @@ E.g. a website return an image that contains "404 page not found!", all readable
 
 A normal detection checks if a website source contains the detection string or not (It's similar to going to a website and clicking view page source)
 
+You can also detect on source code like tags etc..
+
 E.g. a website returns "404 page not found!", a logic checks if "404 page not found" in the source code or not
 
 ```json
@@ -131,6 +133,8 @@ E.g. a website returns "404 page not found!", a logic checks if "404 page not fo
 ```
 
 An advanced detection checks if the website contains the detection string or not (It's similar to going to a website and right-clicking on an item then choosing inspect feature - This option is very helpful if the target website manipulates DOM)
+
+You cannot detect on source code like tags, I will add this feature later on
 
 E.g. a website returns "404 page not found!", a logic checks if "404 page not found" in the inspected website or not
 
