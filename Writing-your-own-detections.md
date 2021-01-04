@@ -142,7 +142,7 @@ E.g. a website returns "404 page not found!", a logic checks if "404 page not fo
 {
   "return": "true",
   "string": "page not found",
-  "type": "ocr"
+  "type": "advanced"
 }
 ```
 
