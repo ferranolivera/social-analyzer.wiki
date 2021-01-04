@@ -1,0 +1,146 @@
+### Writing Detections
+
+This project utilizes a custom multi layer detection model. The more detections you have against a target, the better detection rate and results
+
+sites.json is a list of items, each item considered a website entry
+
+```json
+[
+  {
+    "url": "This is the target website with {username}",
+    "detections": [
+      {
+        "return": "What does the evaluation from finding some string return? (false or true)",
+        "string": "A string to detect on",
+        "type": "There 3 type of detections: ocr, normal or advanced"
+      }
+    ],
+    "selected": "Auto select this item on loading the project? (false or true)",
+    "timeout": "Add Time out (in seconds), if 0 then it will use 5 seconds",
+    "implicit": "Add Time out (in seconds), if 0 then it will use 5 seconds",
+    "type": "What is the website category? (One word E.g. Fun)"
+  }
+]
+```
+
+The detection structure is an array of items that returns true or false. Each valid logic will add 1 to a counter
+
+```json
+"detections": [
+    {
+      "return": "false",
+      "string": "page not found",
+      "type": ""
+    }
+]
+```
+
+E.g. If a website did not have "page not found" then add 1 to the counter. If the website has "your name is:" then add 1 to the counter. This means that we have 2 out 2 items that are valid in the logic
+
+```json
+"detections": [
+    {
+      "return": "false",
+      "string": "page not found",
+      "type": "normal"
+    },
+    {
+      "return": "true",
+      "string": "your name is:",
+      "type": "normal"
+    }
+  ]
+```
+
+E.g. The target website is https://example.ccc that has an option to view a publicly available profile (johndoe) by adding /p/johndoe. The result is a profile that does not include this string "page not found" and has your name is: johndoe
+
+```json
+[
+  {
+    "url": "https://example.com/p/{username}",
+    "detections": [
+      {
+        "return": "false",
+        "string": "page not found",
+        "type": "normal"
+      },
+      {
+        "return": "true",
+        "string": "your name is:",
+        "type": "normal"
+      }
+    ],
+    "selected": "false",
+    "timeout": 0,
+    "implicit": 0,
+    "type": "other"
+  }
+]
+```
+
+You can add {username} to the detection item for more accuracy as the following
+
+```json
+[
+  {
+    "url": "https://example.com/p/{username}",
+    "detections": [
+      {
+        "return": "false",
+        "string": "page not found",
+        "type": "normal"
+      },
+      {
+        "return": "true",
+        "string": "your name is: {username}",
+        "type": "normal"
+      }
+    ],
+    "selected": "false",
+    "timeout": 0,
+    "implicit": 0,
+    "type": "other"
+  }
+]
+```
+
+### Types of Detections:
+
+An Optical Character Recognition (OCR) checks if a website screenshot contains the detection string or not
+
+E.g. a website return an image that contains "404 page not found!", all readable characters are retrieved by ocr. A logic checks if "page not found" in the output
+
+```json
+{
+  "return": "true",
+  "string": "page not found",
+  "type": "normal"
+}
+```
+
+A normal detection checks if a website source contains the detection string or not (It's similar to going to a website and clicking view page source)
+
+E.g. a website returns "404 page not found!", a logic checks if "404 page not found" in the source code or not
+
+```json
+{
+  "return": "true",
+  "string": "page not found",
+  "type": "normal"
+}
+```
+
+An advanced detection checks if the website contains the detection string or not (It's similar to going to a website and right-clicking on an item then choosing inspect feature - This option is very helpful if the target website manipulates DOM)
+
+E.g. a website returns "404 page not found!", a logic checks if "404 page not found" in the inspected website or not
+
+```json
+{
+  "return": "true",
+  "string": "page not found",
+  "type": "ocr"
+}
+```
+
+### Testing Detections
+Detection are tested with my Dedicated Testing System called Macaws before and after pushing them to this GitHub (Some tests are Site Status, Name Checking, Similarity Checking & Alexa Metrics)
