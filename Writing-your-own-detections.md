@@ -1,8 +1,8 @@
 ### Writing Detections
 
-This project utilizes a custom multi layer detection model. The more detections you have against a target, the better detection rate and results
+This project utilizes a custom multi layer detection model - The more detections you have for a specific target, the better detection rate and results
 
-sites.json is a list of items, each item considered a website entry
+`social-analyzer/sites.json` file has a `list` of items called website entries
 
 ```json
 [
@@ -23,7 +23,7 @@ sites.json is a list of items, each item considered a website entry
 ]
 ```
 
-The detection structure is an array of items that returns true or false. Each valid logic will add 1 to a counter
+The `detections` key is a `list` of items, each item is a detection that returns `true` or `false` when the logic is evaluated and matched the `return` value
 
 ```json
 "detections": [
@@ -35,7 +35,7 @@ The detection structure is an array of items that returns true or false. Each va
 ]
 ```
 
-Example: If a website did not have "page not found" then add 1 to the counter. If the website has "your name is:" then add 1 to the counter. This means that we have 2 out 2 items that are valid in the logic
+Example: If a website does not have `page not found` then add 1 to the counter. If the website has `your name is:` then add 1 to the counter. This means that we have 2 out 2 `detections` that are valid in the logic
 
 ```json
 "detections": [
@@ -52,7 +52,7 @@ Example: If a website did not have "page not found" then add 1 to the counter. I
   ]
 ```
 
-Example: The target website is https://example.ccc that has an option to view a publicly available profile (johndoe) by adding /p/johndoe. The result is a profile that does not include this string "page not found" and has your name is: johndoe
+Example: The target website `https://example.ccc` has a publicly available profile for `johndoe` that can be access at `https://example.ccc/p/johndoe`. The result is `johndoe` profile that does not include `page not found` and has `your name is:` johndoe
 
 ```json
 [
@@ -78,7 +78,7 @@ Example: The target website is https://example.ccc that has an option to view a 
 ]
 ```
 
-You can add {username} to the detection item for more accuracy as the following
+You can add `{username}` to the second detection item for more accuracy as the following
 
 ```json
 [
@@ -106,23 +106,25 @@ You can add {username} to the detection item for more accuracy as the following
 
 ### Types of Detections:
 
-An Optical Character Recognition (OCR) checks if a website screenshot contains the detection string or not
+An Optical Character Recognition (OCR) checks if a website screenshot contains the detection `string` or not
 
-Example: A website returns an image that contains "404 page not found!", all readable characters are retrieved by OCR. A logic checks if "page not found" in the output or not
+* Example: A website returns an image that contains `404 page not found!`
+* Detection: Check if `page not found` in the output from OCR or not
 
 ```json
 {
   "return": "false",
   "string": "page not found",
-  "type": "normal"
+  "type": "ocr"
 }
 ```
 
-A normal detection checks if a website source code contains the detection string or not (It's similar to going to a website and clicking view page source)
+A normal detection checks if a website source code contains the detection `string` or not (It's similar to going to a website and clicking view page source)
 
 You can also detect on some source code like tags etc..
 
-Example: A website returns "username is: johndoe", a logic checks if "username is" in the source code or not
+* Example: A website returns `username is: johndoe`
+* Detection: Check if `username is` in the source code or not
 
 ```json
 {
@@ -132,11 +134,12 @@ Example: A website returns "username is: johndoe", a logic checks if "username i
 }
 ```
 
-An advanced detection checks if the website contains the detection string or not (It's similar to going to a website and right-clicking on an item then choosing inspect feature - This option is very helpful if the target website manipulates DOM)
+An advanced detection checks if the website contains the detection `string` or not (It's similar to going to a website and right-clicking on an item then choosing inspect feature - This option is very helpful if the target website manipulates DOM)
 
 You cannot detect on source code like tags, I will add this feature later on
 
-Example: A website returns "username is: johndoe", a logic checks if "username is" in the inspected website or not
+* Example: A website returns `username is: johndoe
+* Detection: Check if `username is` in the inspected website or not
 
 ```json
 {
@@ -150,5 +153,5 @@ Example: A website returns "username is: johndoe", a logic checks if "username i
 Detection are tested with my Dedicated Testing System called Macaw before and after pushing them to this GitHub (Some tests are Site Status, Name Checking, Similarity Checking & Alexa Metrics)
 
 ### Contribution
-- Make sure that you have a legit website and has higher Alexa ranking otherwise Macaw will flag it
-- Focus on adding more detections to a website (Do not focus on adding more websites with lower detection quality)
+* Make sure that you have a legit website and has higher Alexa ranking otherwise Macaw will flag it
+* Focus on adding more detections to a website (Do not focus on adding more websites with lower detection quality)
