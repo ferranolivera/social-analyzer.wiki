@@ -108,11 +108,11 @@ You can add {username} to the detection item for more accuracy as the following
 
 An Optical Character Recognition (OCR) checks if a website screenshot contains the detection string or not
 
-Example: A website returns an image that contains "404 page not found!", all readable characters are retrieved by OCR. A logic checks if "page not found" in the output
+Example: A website returns an image that contains "404 page not found!", all readable characters are retrieved by OCR. A logic checks if "page not found" in the output or not
 
 ```json
 {
-  "return": "true",
+  "return": "false",
   "string": "page not found",
   "type": "normal"
 }
@@ -122,12 +122,12 @@ A normal detection checks if a website source code contains the detection string
 
 You can also detect on some source code like tags etc..
 
-Example: A website returns "404 page not found!", a logic checks if "404 page not found" in the source code or not
+Example: A website returns "username is: johndoe", a logic checks if "username is" in the source code or not
 
 ```json
 {
   "return": "true",
-  "string": "page not found",
+  "string": "username is",
   "type": "normal"
 }
 ```
@@ -136,15 +136,19 @@ An advanced detection checks if the website contains the detection string or not
 
 You cannot detect on source code like tags, I will add this feature later on
 
-Example: A website returns "404 page not found!", a logic checks if "404 page not found" in the inspected website or not
+Example: A website returns "username is: johndoe", a logic checks if "username is" in the inspected website or not
 
 ```json
 {
   "return": "true",
-  "string": "page not found",
+  "string": "username is",
   "type": "advanced"
 }
 ```
 
 ### Testing Detections
 Detection are tested with my Dedicated Testing System called Macaw before and after pushing them to this GitHub (Some tests are Site Status, Name Checking, Similarity Checking & Alexa Metrics)
+
+### Contribution
+- Make sure that you have a legit website and has higher Alexa ranking otherwise Macaw will flag it
+- Focus on adding more detections to a website (Do not focus on adding more websites with lower detection quality)
