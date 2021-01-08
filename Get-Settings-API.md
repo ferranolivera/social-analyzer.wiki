@@ -1,4 +1,4 @@
-To get the current settings, you need use this route `/get_settings`. This route will respond with a dictionary object that has `proxy:"target http or https proxy"`, `user_agent:"custom user agent"`, `google:["google api key","google api cv"]` and `websites:[{website entry},{website entry},{website entry}..]`
+To get the current settings, you need to use this route `/get_settings`. This route will respond with a dictionary object that has `proxy:"target http or https proxy"`, `user_agent:"custom user agent"`, `google:["google api key","google api cv"]` and `websites:[{website entry},{website entry},{website entry}..]`
 
 ```bash
 curl -X GET http://0.0.0.0:9005/get_settings
