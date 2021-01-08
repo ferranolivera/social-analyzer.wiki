@@ -1,3 +1,4 @@
+## Get Settings
 To get the current settings, you need to use this route `/get_settings`. This route will respond with a dictionary object that has `proxy:target http or https proxy`, `user_agent:custom user agent`, `google:[google api key,google api cv]` and `websites:[{website entry},{website entry},{website entry}..]`
 
 ```bash
@@ -41,6 +42,7 @@ Each website entry has `"index": an index`, `"url":"example.ccc"` and `"selected
    ]
 ```
 
+## Save Settings
 To save the current settings, you need to use this route `/save_settings`. It needs the following parameters `websites=indexes separated by comma`, `user_agent=custom user agent`, `proxy=target http or https proxy`, `google_key=google api key` & `google_cv=google cv key`
 
 ```bash
