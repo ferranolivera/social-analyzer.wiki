@@ -1,6 +1,24 @@
 Welcome to the social-analyzer wiki!
 
-This project contains API and Web App for analyzing & finding a person profile across 300+ social media websites. It includes different string analysis and detection modules, you can choose which combination of modules to use during the investigation. The detection modules utilize a rating mechanism based on different detection techniques, which produces a rate value that starts from 0 to 100 (No-Maybe-Yes)
+### Examples
+* [WordInfo](https://github.com/qeeqbox/social-analyzer/wiki/examples#wordinfo---interacts-with-duckduckgo-api)
+* [MostCommon](https://github.com/qeeqbox/social-analyzer/wiki/examples#mostcommon---finds-all-common-words-in-a-string-sort-them-by-language)
+* [SplitWordsByUpperCase](https://github.com/qeeqbox/social-analyzer/wiki/examples#splitwordsbyuppercase---finds-upper-case-words-in-a-string-and-splits-them)
+* [SplitWordsByAlphabet](https://github.com/qeeqbox/social-analyzer/wiki/examples#splitwordsbyalphabet---finds-words-start-with-alphabet-letters-in-a-string-and-splits-them)
+* [ConvertNumbers](https://github.com/qeeqbox/social-analyzer/wiki/examples#convertnumbers---finds-numbers-in-words-and-convert-them-into-letters)
+* [FindNumbers](https://github.com/qeeqbox/social-analyzer/wiki/examples#findnumbers---finds-all-numbers-in-a-string)
+* [FindUserProflesFast](https://github.com/qeeqbox/social-analyzer/wiki/examples#finduserproflesfast---finds-profiles-with-get-requests-based-on-detection-table-fast)
+* [FindUserProflesSlow](https://github.com/qeeqbox/social-analyzer/wiki/examples#finduserproflesslow---finds-profiles-with-a-webdriver-based-on-detection-table-slow)
+* [ShowUserProflesSlow](https://github.com/qeeqbox/social-analyzer/wiki/examples#showuserproflesslow---finds-profiles-with-a-webdriver-based-on-detection-table-slow)
+
+### API
+* [get-settings](https://github.com/qeeqbox/social-analyzer/wiki/backend-api#get-settings)
+* [save-settings](https://github.com/qeeqbox/social-analyzer/wiki/backend-api#save-settings)
+* [String\profile Analysis](https://github.com/qeeqbox/social-analyzer/wiki/backend-api#analyze-stringprofile)
+
+### Detections
+* [Detectons model](https://github.com/qeeqbox/social-analyzer/wiki/detections#detections-model)
+* [Write your own detections](https://github.com/qeeqbox/social-analyzer/wiki/detections#writing-detections)
 
 ### Abbreviations list
 * Macaw (Dedicated Testing System)
