@@ -7,7 +7,7 @@
 ### SplitWordsByUpperCase - Finds upper case words in a string and splits them
 <img src="https://raw.githubusercontent.com/qeeqbox/social-analyzer/main/readme/splitwordsbyuppercase.png" style="max-width:768px"/>
 
-### SplitWordsByUpperCase - Finds words start with Alphabet letters in a string and splits them
+### SplitWordsByAlphabet - Finds words start with Alphabet letters in a string and splits them
 <img src="https://raw.githubusercontent.com/qeeqbox/social-analyzer/main/readme/splitwordsbyalphabet.png" style="max-width:768px"/>
 
 ### ConvertNumbers - Finds numbers in words and convert them into letters
