@@ -1,36 +1,27 @@
-```bash
-[ Backend route (Post Request) ]
+To analyze a string or profile, you need to use this route `/url`. This route needs the following parameters `string=string to analyze`, `option=an option to use` & `uuid=some random uuid` 
 
-http://0.0.0.0:9005/url
-```
+The current `option[s]` that you can choose from are 
 
 ```bash
-[ Input Parameters ]
-
-string <- a buffer
-option <- analysis option
-uuid   <- any random letters or numbers value
-```
-
-```bash
-[ Input Options ]
-
 LookUps                <- Interacts with google api (Needs an API key & CV)
 WordInfo               <- Interacts with duckduckgo api
+CustomSearch           <- Finds profile by using custom search queries (Needs an API key & CV)
 MostCommon             <- Finds all common words in a string, sort them by language
 SplitWordsByUpperCase  <- Finds upper case words in a string and splits them
 SplitWordsByAlphabet   <- Finds words start with Alphabet letters in a string and splits them
 ConvertNumbers         <- Finds numbers in words and convert them into letters
 FindNumbers            <- Finds all numbers in a string
 FindSymbols            <- Finds all symbols in a string
+FindOrigins            <- Finds all sub words and their origins
 FindUserProflesFast    <- Finds profiles with get requests based on detection table (fast)
 FindUserProflesSlow    <- Finds profiles with webdriver based on detection table (slow)
 ShowUserProflesSlow    <- Screenshot profiles with webdriver (slow)
 FindUserProflesSpecial <- Finds profiles based on special detection table (slow & limited)
 ```
 
+Example of analyzing `string=joe` with `option=WordInfo`
+
 ```bash
-[ Example ]
 
 curl -X POST http://0.0.0.0:9005/url -d "string=joe&option=WordInfo&uuid=12345678"
 
