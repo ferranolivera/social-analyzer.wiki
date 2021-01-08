@@ -1,4 +1,4 @@
-### Writing Detections
+### Detections model
 
 This project utilizes a custom multi layer detection model - The more detections you have for a specific target, the better detection rate and results
 
@@ -34,6 +34,8 @@ The `detections` key is a `list` of items, each item is a detection that returns
     }
 ]
 ```
+
+### Writing Detections
 
 Example: If a website does not have `page not found` then add 1 to the counter. If the website has `your name is:` then add 1 to the counter. This means that we have 2 out 2 `detections` that are valid in the logic
 
