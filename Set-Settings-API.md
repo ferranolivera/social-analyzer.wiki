@@ -1,21 +1,5 @@
-```bash
-[ Backend route (Post Request) ]
-
-http://0.0.0.0:9005/save_settings
-```
+To save the current settings, you need to use this route `/save_settings`. It needs the following parameters `websites=indexes separated by comma`, `user_agent=custom user agent`, `proxy=target http or https proxy`, `google_key=google api key` & `google_cv=google cv key`
 
 ```bash
-[ Input Parameters ]
-
-detections <- a buffer of websites to turn on (indexes from get_settings)
-google_key <- google api key
-google_cv  <- google api cv
-```
-
-```bash
-[ Example ]
-
-curl -X POST http://0.0.0.0:9005/save_settings -d "detections=1,2,3,4,5&google_key=******&google_cv=******" 
-
-"Done"
+curl -X POST http://0.0.0.0:9005/save_settings -d "websites=1,2&user_agent=Mozilla&proxy=&google_key=******&google_cv=******" 
 ```
