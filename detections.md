@@ -17,7 +17,7 @@ This project utilizes a custom multi layer detection model - The more detections
     ],
     "selected": "Auto select this item on loading the project? (false or true)",
     "timeout": "Add Time out (in seconds), if 0 then it will use 5 seconds",
-    "implicit": "Add Time out (in seconds), if 0 then it will use 5 seconds",
+    "implicit": "Add Implicit Time out (in seconds), if 0 then it will use 5 seconds",
     "type": "What is the website category? (One word E.g. Fun)"
   }
 ]
