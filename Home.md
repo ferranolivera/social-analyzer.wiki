@@ -12,9 +12,9 @@ Welcome to the social-analyzer wiki!
 * [ShowUserProflesSlow](https://github.com/qeeqbox/social-analyzer/wiki/examples#showuserproflesslow---finds-profiles-with-a-webdriver-based-on-detection-table-slow)
 
 ### API
-* [get-settings](https://github.com/qeeqbox/social-analyzer/wiki/backend-api#get-settings)
-* [save-settings](https://github.com/qeeqbox/social-analyzer/wiki/backend-api#save-settings)
-* [String\profile Analysis](https://github.com/qeeqbox/social-analyzer/wiki/backend-api#analyze-stringprofile)
+* [Get Settings](https://github.com/qeeqbox/social-analyzer/wiki/backend-api#get-settings)
+* [Save Settings](https://github.com/qeeqbox/social-analyzer/wiki/backend-api#save-settings)
+* [String & Profile Analysis](https://github.com/qeeqbox/social-analyzer/wiki/backend-api#analyze-stringprofile)
 
 ### Detections
 * [Detectons model](https://github.com/qeeqbox/social-analyzer/wiki/detections#detections-model)
