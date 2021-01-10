@@ -19,6 +19,7 @@ Welcome to the social-analyzer wiki!
 ### Detections
 * [Detectons model](https://github.com/qeeqbox/social-analyzer/wiki/detections#detections-model)
 * [Write your own detections](https://github.com/qeeqbox/social-analyzer/wiki/detections#writing-detections)
+* [Write your own detections](https://github.com/qeeqbox/social-analyzer/wiki/detections#non-english-detection)
 
 ### Abbreviations list
 * Macaw (Dedicated Testing System)
