@@ -151,6 +151,35 @@ You cannot detect on source code like tags, I will add this feature later on
 }
 ```
 
+### non-English detection
+This project is universal and allows detecting on non-English words. You **only** need to have that non-english sentence or word in the `string` filed.
+
+Example: The target South Korean website `https://example.ccc` has a publicly available profile for `johndoe` that can be access at `https://example.ccc/p/johndoe`. The result is `johndoe` profile that does not include `오류` and has `프로필`
+
+```json
+[
+  {
+    "url": "https://example.ccc/p/{username}",
+    "detections": [
+      {
+        "return": "false",
+        "string": "오류",
+        "type": "normal"
+      },
+      {
+        "return": "true",
+        "string": "프로필",
+        "type": "normal"
+      }
+    ],
+    "selected": "false",
+    "timeout": 0,
+    "implicit": 0,
+    "type": "other"
+  }
+]
+```
+
 ### Testing Detections
 Detection are tested with my Dedicated Testing System called Macaw before and after pushing them to this GitHub (Some tests are Site Status, Name Checking, Similarity Checking & Alexa Metrics)
 
