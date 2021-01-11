@@ -50,7 +50,7 @@ curl -X POST http://0.0.0.0:9005/save_settings -d "websites=1,2&user_agent=Mozil
 ```
 
 ## Analyze string\profile
-To analyze a string or profile, you need to use this route `/url`. This route needs the following parameters `string=string to analyze`, `option=an option to use` & `uuid=some random uuid` 
+To analyze a string or profile, you need to use this route `/analyze_string`. This route needs the following parameters `string=string to analyze`, `option=an option to use` & `uuid=some random uuid` 
 
 The current `option[s]` that you can choose from are 
 
@@ -75,7 +75,7 @@ Example of analyzing `string=joe` with `option=WordInfo`
 
 ```bash
 
-curl -X POST http://0.0.0.0:9005/url -d "string=joe&option=WordInfo&uuid=12345678"
+curl -X POST http://0.0.0.0:9005/analyze_string -d "string=joe&option=WordInfo&uuid=12345678"
 
 {
    "info": {
