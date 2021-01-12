@@ -30,12 +30,12 @@ Each website entry has `"index": an index`, `"url":"example.ccc"` and `"selected
          "selected":"false"
       },
       {
-         "index":0,
+         "index":1,
          "url":"example2.ccc",
          "selected":"true"
       },
       {
-         "index":0,
+         "index":2,
          "url":"example3.ccc",
          "selected":"false"
       }
