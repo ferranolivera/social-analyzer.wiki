@@ -35,75 +35,32 @@ The `detections` key is a `list` of items, each item is a detection that returns
 ]
 ```
 
-### Writing Detections
+### Detection
+A detection is term for any detection that <ins>returns true and counted as a hit</ins>. It's usually used in combination with other detections that return true. The easiest way of understanding this detection is to think of a something that you do not want to detect on
 
-Example: If a website does not have `page not found` then add 1 to the counter. If the website has `your name is:` then add 1 to the counter. This means that we have 2 out 2 `detections` that are valid in the logic
+* Example: A website returns `Hello {username}`
+* Detection: Check if `resource is unavailable` in not in the source code or not
 
 ```json
-"detections": [
-    {
-      "return": "false",
-      "string": "page not found",
-      "type": "normal"
-    },
-    {
-      "return": "true",
-      "string": "your name is:",
-      "type": "normal"
-    }
-  ]
+{
+  "return": "false",
+  "string": "Hello {username}",
+  "type": "normal"
+}
 ```
 
-Example: The target website `https://example.ccc` has a publicly available profile for `johndoe` that can be access at `https://example.ccc/p/johndoe`. The result is `johndoe` profile that does not include `page not found` and has `your name is:` johndoe
+### Reverse Detection
+Reverse Detection is a term I use for any detection that <ins>returns false and counted a hit</ins>. It's usually used in a combination with other detections that return true. The easiest way of understanding this type is to think of a something that you do not want to detect on
+
+* Example: A website returns `resource is unavailable` if an error is occurred
+* Detection: Check if `resource is unavailable` in not in the source code or not
 
 ```json
-[
-  {
-    "url": "https://example.ccc/p/{username}",
-    "detections": [
-      {
-        "return": "false",
-        "string": "page not found",
-        "type": "normal"
-      },
-      {
-        "return": "true",
-        "string": "your name is:",
-        "type": "normal"
-      }
-    ],
-    "selected": "false",
-    "timeout": 0,
-    "implicit": 0,
-    "type": "other"
-  }
-]
-```
-
-You can add `{username}` to the second detection item for more accuracy as the following
-
-```json
-[
-  {
-    "url": "https://example.ccc/p/{username}",
-    "detections": [
-      {
-        "return": "false",
-        "string": "page not found",
-        "type": "normal"
-      },
-      {
-        "return": "true",
-        "string": "your name is: {username}",
-        "type": "normal"
-      }
-    ],
-    "selected": "false",
-    "timeout": 0,
-    "implicit": 0,
-    "type": "other"
-  }
-]
+{
+  "return": "false",
+  "string": "resource is unavailable",
+  "type": "normal"
+}
 ```
 
 ### Types of Detections:
@@ -169,6 +126,77 @@ Example: The target South Korean website `https://example.ccc` has a publicly av
       {
         "return": "true",
         "string": "프로필",
+        "type": "normal"
+      }
+    ],
+    "selected": "false",
+    "timeout": 0,
+    "implicit": 0,
+    "type": "other"
+  }
+]
+```
+
+### Writing Detections
+
+Example: If a website does not have `page not found` then add 1 to the counter. If the website has `your name is:` then add 1 to the counter. This means that we have 2 out 2 `detections` that are valid in the logic
+
+```json
+"detections": [
+    {
+      "return": "false",
+      "string": "page not found",
+      "type": "normal"
+    },
+    {
+      "return": "true",
+      "string": "your name is:",
+      "type": "normal"
+    }
+  ]
+```
+
+Example: The target website `https://example.ccc` has a publicly available profile for `johndoe` that can be access at `https://example.ccc/p/johndoe`. The result is `johndoe` profile that does not include `page not found` and has `your name is:` johndoe
+
+```json
+[
+  {
+    "url": "https://example.ccc/p/{username}",
+    "detections": [
+      {
+        "return": "false",
+        "string": "page not found",
+        "type": "normal"
+      },
+      {
+        "return": "true",
+        "string": "your name is:",
+        "type": "normal"
+      }
+    ],
+    "selected": "false",
+    "timeout": 0,
+    "implicit": 0,
+    "type": "other"
+  }
+]
+```
+
+You can add `{username}` to the second detection item for more accuracy as the following
+
+```json
+[
+  {
+    "url": "https://example.ccc/p/{username}",
+    "detections": [
+      {
+        "return": "false",
+        "string": "page not found",
+        "type": "normal"
+      },
+      {
+        "return": "true",
+        "string": "your name is: {username}",
         "type": "normal"
       }
     ],
