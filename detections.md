@@ -2,6 +2,8 @@
 
 This project utilizes a custom multi layer detection model - The more detections you have for a specific target, the better detection rate and results
 
+<img src="https://raw.githubusercontent.com/qeeqbox/social-analyzer/main/readme/model.jpg" style="max-width:768px"/>
+
 `social-analyzer/sites.json` file has a `list` of items called website entries
 
 ```json
