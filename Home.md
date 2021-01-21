@@ -18,6 +18,7 @@ Welcome to the social-analyzer wiki!
 
 ### Detections
 * [Detectons model](https://github.com/qeeqbox/social-analyzer/wiki/detections#detections-model)
+* [Detectons model](https://github.com/qeeqbox/social-analyzer/wiki/detections#reverse-detection)
 * [Write your own detections](https://github.com/qeeqbox/social-analyzer/wiki/detections#writing-detections)
 * [non-English detection](https://github.com/qeeqbox/social-analyzer/wiki/detections#non-english-detection)
 
