@@ -17,8 +17,8 @@ Welcome to the social-analyzer wiki!
 * [String & Profile Analysis](https://github.com/qeeqbox/social-analyzer/wiki/backend-api#analyze-stringprofile)
 
 ### Detections
-* [Detectons model](https://github.com/qeeqbox/social-analyzer/wiki/detections#detections-model)
-* [Detectons model](https://github.com/qeeqbox/social-analyzer/wiki/detections#reverse-detection)
+* [Detections model](https://github.com/qeeqbox/social-analyzer/wiki/detections#detections-model)
+* [Reverse Detection](https://github.com/qeeqbox/social-analyzer/wiki/detections#reverse-detection)
 * [Write your own detections](https://github.com/qeeqbox/social-analyzer/wiki/detections#writing-detections)
 * [non-English detection](https://github.com/qeeqbox/social-analyzer/wiki/detections#non-english-detection)
 
