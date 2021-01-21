@@ -52,7 +52,7 @@ A detection is term for any detection that <ins>returns true and counted as a hi
 ```
 
 ### Reverse Detection
-Reverse Detection is a term I use for any detection that <ins>returns false and counted a hit</ins>. It's usually used in a combination with other detections that return true. The easiest way of understanding this type is to think of a something that you do not want to detect on
+Reverse Detection is a term I use for any detection that <ins>returns false and counted as a hit</ins>. It's usually used in a combination with other detections that return true. The easiest way of understanding this type is to think of a something that you do not want to detect on
 
 * Example: A website returns `resource is unavailable` if an error is occurred
 * Detection: Check if `resource is unavailable` in not in the source code or not
