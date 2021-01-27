@@ -1,15 +1,15 @@
 Welcome to the social-analyzer wiki!
 
 ### Web App
-* [WordInfo](https://github.com/qeeqbox/social-analyzer/wiki/examples#wordinfo---interacts-with-duckduckgo-api)
-* [MostCommon](https://github.com/qeeqbox/social-analyzer/wiki/examples#mostcommon---finds-all-common-words-in-a-string-sort-them-by-language)
-* [SplitWordsByUpperCase](https://github.com/qeeqbox/social-analyzer/wiki/examples#splitwordsbyuppercase---finds-upper-case-words-in-a-string-and-splits-them)
-* [SplitWordsByAlphabet](https://github.com/qeeqbox/social-analyzer/wiki/examples#splitwordsbyalphabet---finds-words-start-with-alphabet-letters-in-a-string-and-splits-them)
-* [ConvertNumbers](https://github.com/qeeqbox/social-analyzer/wiki/examples#convertnumbers---finds-numbers-in-words-and-convert-them-into-letters)
-* [FindNumbers](https://github.com/qeeqbox/social-analyzer/wiki/examples#findnumbers---finds-all-numbers-in-a-string)
-* [FindUserProflesFast](https://github.com/qeeqbox/social-analyzer/wiki/examples#finduserproflesfast---finds-profiles-with-get-requests-based-on-detection-table-fast)
-* [FindUserProflesSlow](https://github.com/qeeqbox/social-analyzer/wiki/examples#finduserproflesslow---finds-profiles-with-a-webdriver-based-on-detection-table-slow)
-* [ShowUserProflesSlow](https://github.com/qeeqbox/social-analyzer/wiki/examples#showuserproflesslow---finds-profiles-with-a-webdriver-based-on-detection-table-slow)
+* [WordInfo](https://github.com/qeeqbox/social-analyzer/wiki/web-app#wordinfo---interacts-with-duckduckgo-api)
+* [MostCommon](https://github.com/qeeqbox/social-analyzer/wiki/web-app#mostcommon---finds-all-common-words-in-a-string-sort-them-by-language)
+* [SplitWordsByUpperCase](https://github.com/qeeqbox/social-analyzer/wiki/web-app#splitwordsbyuppercase---finds-upper-case-words-in-a-string-and-splits-them)
+* [SplitWordsByAlphabet](https://github.com/qeeqbox/social-analyzer/wiki/web-app#splitwordsbyalphabet---finds-words-start-with-alphabet-letters-in-a-string-and-splits-them)
+* [ConvertNumbers](https://github.com/qeeqbox/social-analyzer/wiki/web-app#convertnumbers---finds-numbers-in-words-and-convert-them-into-letters)
+* [FindNumbers](https://github.com/qeeqbox/social-analyzer/wiki/web-app#findnumbers---finds-all-numbers-in-a-string)
+* [FindUserProflesFast](https://github.com/qeeqbox/social-analyzer/wiki/web-app#finduserproflesfast---finds-profiles-with-get-requests-based-on-detection-table-fast)
+* [FindUserProflesSlow](https://github.com/qeeqbox/social-analyzer/wiki/web-app#finduserproflesslow---finds-profiles-with-a-webdriver-based-on-detection-table-slow)
+* [ShowUserProflesSlow](https://github.com/qeeqbox/social-analyzer/wiki/web-app#showuserproflesslow---finds-profiles-with-a-webdriver-based-on-detection-table-slow)
 
 ### API
 * [Get Settings](https://github.com/qeeqbox/social-analyzer/wiki/backend-api#get-settings)
