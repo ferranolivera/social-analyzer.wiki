@@ -29,7 +29,7 @@ The node CLI & Python CLI are almost identical. They both produce similar result
 * `list` List of all available websites
 * * `--list`
 
-### Running NodeJS CLI
+### NodeJS CLI Example
 ```
 $ node app.js --cli --mode "fast" --username "johndoe" --websites "youtube pinterest tumblr" --output "pretty"
 [!] Detections are updated every often, make sure to get the most updated ones
@@ -69,7 +69,7 @@ $ node app.js --cli --mode "fast" --username "johndoe" --websites "youtube pinte
 ]
 ```
 
-### Running Python CLI
+### Python CLI Example
 ```
 python3 app.py --cli --mode "fast" --username "johndoe" --websites "youtube pinterest tumblr" --output "pretty"
 [!] Detections are updated every often, make sure to get the most updated ones
