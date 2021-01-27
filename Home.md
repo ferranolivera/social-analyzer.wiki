@@ -1,6 +1,6 @@
 Welcome to the social-analyzer wiki!
 
-### Examples
+### Web App
 * [WordInfo](https://github.com/qeeqbox/social-analyzer/wiki/examples#wordinfo---interacts-with-duckduckgo-api)
 * [MostCommon](https://github.com/qeeqbox/social-analyzer/wiki/examples#mostcommon---finds-all-common-words-in-a-string-sort-them-by-language)
 * [SplitWordsByUpperCase](https://github.com/qeeqbox/social-analyzer/wiki/examples#splitwordsbyuppercase---finds-upper-case-words-in-a-string-and-splits-them)
