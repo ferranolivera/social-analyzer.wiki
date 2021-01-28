@@ -1,18 +1,18 @@
 ### Types of profiles
-There are 3 types of profiles: `detected`, `unknown` and `failed`. Each one of these represent a profile in a website. The types are used to determinate whether a profile exists or not. Also, determinate what information are gathered from the profiles. This referred to `output` tags.
+There are 3 types of profiles: `detected`, `unknown`, and `failed`. Each one of these represents a profile on a website. The types are used to determine whether a profile exists or not. Also, determine what information is gathered from the profiles. This referred to `output` tags.
 
 ### Detected
-This type means the profile was detected with social-analyzer engine. However, this does not mean the profile exists! When a profile is detected, there will be a rate (0-100) shown to the user. The higher value shown, the most likely it's a legit profile.
+This means the profile was detected with social-analyzer engine. However, this does not mean the profile exists! When a profile is detected, there will be a rate (0-100) shown to the user. The higher value is shown, the most likely it's a legit profile.
 
 The `output` tags are  `found,link,rate,text,language,title,type`
 
 ### Unknown
-This type means the profile was detected with social-analyzer engine, or the profile did not meet the detection requirements.
+This means the profile was detected with social-analyzer engine, or the profile did not meet the detection requirements.
 
 The `output` tags are  `link,text,language,title,type`
 
 ### Failed
-This type means that there is some sort of connectivity issue when trying to retrieve the profile. In this case there the only provided information regarding the profile is the link.
+This means that there is some sort of connectivity issue when trying to retrieve the profile. In this case there the only provided information regarding the profile is the link.
 
 The `output` tags are  `link`
 
@@ -62,9 +62,9 @@ The `output` tags are  `link`
 ```
 
 ### Web App vs CLI
-* Web App a detected profile will show as bright text (readable)
-* Web App an unknown profile will show as half bright text (could read)
-* Web App a failed profile will show as very dark text (hard to read)
-* CLI a detected profile will show under [detected]
-* CLI an unknown profile will show under [unknown]
-* CLI a failed profile will show under [failed]
+* Web App - A detected profile will show as bright text (readable)
+* Web App - An unknown profile will show as half-bright text (could read)
+* Web App - A failed profile will show as very dark text (hard to read)
+* CLI - A detected profile will show under [detected]
+* CLI - An unknown profile will show under [unknown]
+* CLI - A failed profile will show under [failed]
