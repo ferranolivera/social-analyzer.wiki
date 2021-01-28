@@ -6,7 +6,7 @@ The Python & NodeJS CLI are almost identical. They both produce similar results 
 * `username` Any sort of string
 * * `--username "johndoe9999"`
 * * `--username "john doe 9999"`
-* `websites` Your target website or websites separated by comma. You can use the word all for all websites.
+* `websites` Your target website or websites separated by a comma. You can use the word all for all websites.
 * * `--websites "youtube"`
 * * `--websites "youtube,tiktok"`
 * * `--websites "all"`
@@ -15,16 +15,16 @@ The Python & NodeJS CLI are almost identical. They both produce similar results 
 * `output` How do you want the output? json or pretty
 * * `--output "json"`
 * * `--output "pretty"`
-* `options` This is used to determinate what kinda of information do you want? if any of `link`, `rate`, `title` or `text` tags is provided, then the profile will only show the provided tag. You can also have multi tags separated by comma
+* `options` This is used to determine what kinda information do you want? if any of `link`, `rate`, `title` or `text` tags is provided, then the profile will only show the provided tag. You can also have multi tags separated by a comma
 * * `--options "link"`
 * * `--options "title,link"`
-* `method` This is used to determinate how to handle detected, failed and unknown profiles. `find` used for detected profiles only and `get` used to bring profiles regardless their status. `all` is a combination between `find` and `get`. The default is `all` which will show all profiles
+* `method` This is used to determine how to handle detected, failed and unknown profiles. `find` is used for detected profiles only, and `get` used to bring profiles regardless of their status. `all` is a combination between `find` and `get`. The default is `all` which will show all profiles
 * * `--method "all"`
 * * `--method "get"`
 * * `--method "find"`
 * `docker` Enables the CLI with docker
 * * `--docker`
-* `grid` This option not for CLI because this CLI is limited to FindUserProfilesFast. However, this option allow gird to run
+* `grid` This option not for CLI because this CLI is limited to FindUserProfilesFast. However, this option allows gird to run
 * * `--docker`
 * `list` List of all available websites
 * * `--list`
