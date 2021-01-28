@@ -1,5 +1,11 @@
 Welcome to the social-analyzer wiki!
 
+### Profiles
+* [Types of profiles](https://github.com/qeeqbox/social-analyzer/wiki/profiles#types-of-profiles)
+* [Web App profiles example](https://github.com/qeeqbox/social-analyzer/wiki/profiles#web-app-profiles-examples)
+* [Python & NodeJS CLI profiles example](https://github.com/qeeqbox/social-analyzer/wiki/profiles#python--nodejs-cli-profiles-examples)
+* [Web App vs Python & NodeJS CLI](https://github.com/qeeqbox/social-analyzer/wiki/profiles#web-app-vs-cli)
+
 ### Web App
 * [WordInfo](https://github.com/qeeqbox/social-analyzer/wiki/web-app#wordinfo---interacts-with-duckduckgo-api)
 * [MostCommon](https://github.com/qeeqbox/social-analyzer/wiki/web-app#mostcommon---finds-all-common-words-in-a-string-sort-them-by-language)
