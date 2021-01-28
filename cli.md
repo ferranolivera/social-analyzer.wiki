@@ -1,5 +1,5 @@
-### NodeJS CLI & Python CLI
-The node CLI & Python CLI are almost identical. They both produce similar results except how scraping from profiles is being handled. Both of them are limited to `FindUserProflesFast`.
+### Python & NodeJS CLI
+The Python & NodeJS CLI are almost identical. They both produce similar results except how scraping from profiles is being handled. Both of them are limited to `FindUserProflesFast`.
 
 * `cli` enables the CLI
 * * `--cli`
