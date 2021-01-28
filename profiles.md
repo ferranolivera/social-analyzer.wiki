@@ -1,5 +1,5 @@
 ### Types of profiles
-There are 3 types of profiles: `detected`, `unknown` and `failed`. Each one of these represent a profile in a website. The types are used to determinant if the profile exists or not. Also, determinate what information are gathered from the profiles. This referred to `output` tags.
+There are 3 types of profiles: `detected`, `unknown` and `failed`. Each one of these represent a profile in a website. The types are used to determinate whether a profile exists or not. Also, determinate what information are gathered from the profiles. This referred to `output` tags.
 
 ### Detected
 This type means the profile was detected with social-analyzer engine. However, this does not mean the profile exists! When a profile is detected, there will be a rate (0-100) shown to the user. The higher value shown, the most likely it's a legit profile.
