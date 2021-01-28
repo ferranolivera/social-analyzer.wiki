@@ -23,7 +23,7 @@ Welcome to the social-analyzer wiki!
 * [String & Profile Analysis](https://github.com/qeeqbox/social-analyzer/wiki/backend-api#analyze-stringprofile)
 
 ### CLI
-* [Python & NodeJS CLI](https://github.com/qeeqbox/social-analyzer/wiki/cli#nodejs-cli--python-cli)
+* [Python & NodeJS CLI](https://github.com/qeeqbox/social-analyzer/wiki/cli#python--nodejs-cli)
 * [NodeJS CLI Example](https://github.com/qeeqbox/social-analyzer/wiki/cli#nodejs-cli-example)
 * [Python CLI Example](https://github.com/qeeqbox/social-analyzer/wiki/cli#python-cli-example)
 
