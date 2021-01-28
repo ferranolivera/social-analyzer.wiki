@@ -1,6 +1,6 @@
 ### Detections model
 
-This project utilizes a custom multi layer detection model - The more detections you have for a specific target, the better detection rate and results
+This project utilizes a custom multi-layer detection model - The more detections you have for a specific target, the better detection rate and results
 
 <img src="https://raw.githubusercontent.com/qeeqbox/social-analyzer/main/readme/model.jpg" style="max-width:768px"/>
 
@@ -20,7 +20,7 @@ This project utilizes a custom multi layer detection model - The more detections
     "selected": "Auto select this item on loading the project? (false or true)",
     "timeout": "Add Time out (in seconds), if 0 then it will use 5 seconds",
     "implicit": "Add Implicit Time out (in seconds), if 0 then it will use 5 seconds",
-    "type": "What is the website category? (One word E.g. Fun)"
+    "type": "What is the website category? (One-word E.g. Fun)"
   }
 ]
 ```
@@ -38,10 +38,10 @@ The `detections` key is a `list` of items, each item is a detection that returns
 ```
 
 ### Detection
-A detection is term for any detection that <ins>returns true and counted as a hit</ins>. It's usually used in combination with other detections that return true. The easiest way of understanding this detection is to think of a something that you do not want to detect on
+A detection is term for any detection that <ins>returns true and counted as a hit</ins>. It's usually used in combination with other detections that return true. The easiest way of understanding this detection is to think of something that you do not want to detect on
 
 * Example: A website returns `Hello {username}`
-* Detection: Check if `resource is unavailable` in not in the source code or not
+* Detection: Check if `resource is unavailable` is not in the source code or not
 
 ```json
 {
@@ -52,10 +52,10 @@ A detection is term for any detection that <ins>returns true and counted as a hi
 ```
 
 ### Reverse Detection
-Reverse Detection is a term I use for any detection that <ins>returns false and counted as a hit</ins>. It's usually used in a combination with other detections that return true. The easiest way of understanding this type is to think of a something that you do not want to detect on
+Reverse Detection is a term I use for any detection that <ins>returns false and counted as a hit</ins>. It's usually used in a combination with other detections that return true. The easiest way of understanding this type is to think of something that you do not want to detect on
 
-* Example: A website returns `resource is unavailable` if an error is occurred
-* Detection: Check if `resource is unavailable` in not in the source code or not
+* Example: A website returns `resource is unavailable` if an error has occurred
+* Detection: Check if `resource is unavailable` is not in the source code or not
 
 ```json
 {
@@ -95,9 +95,9 @@ You can also detect on some source code like tags etc..
 }
 ```
 
-An advanced detection checks if the website contains the detection `string` or not (It's similar to going to a website and right-clicking on an item then choosing inspect feature - This option is very helpful if the target website manipulates DOM)
+An advanced detection checks if the website contains the detection `string` or not (It's similar to going to a website and right-clicking on an item then choosing to inspect feature - This option is very helpful if the target website manipulates DOM)
 
-You cannot detect on source code like tags, I will add this feature later on
+You cannot detect source code like tags, I will add this feature later on
 
 * Example: A website returns `username is: johndoe
 * Detection: Check if `username is` in the inspected website or not
@@ -111,9 +111,9 @@ You cannot detect on source code like tags, I will add this feature later on
 ```
 
 ### non-English detection
-This project is universal and allows detecting on non-English words. You **only** need to have that non-english sentence or word in the `string` filed.
+This project is universal and allows the detecting of non-English words. You **only** need to have that non-English sentence or word in the `string` filed.
 
-Example: The target South Korean website `https://example.ccc` has a publicly available profile for `johndoe` that can be access at `https://example.ccc/p/johndoe`. The result is `johndoe` profile that does not include `오류` and has `프로필`
+Example: The target South Korean website `https://example.ccc` has a publicly available profile for `johndoe` that can be accessed at `https://example.ccc/p/johndoe`. The result is `johndoe` profile that does not include `오류` and has `프로필`
 
 ```json
 [
@@ -158,7 +158,7 @@ Example: If a website does not have `page not found` then add 1 to the counter. 
   ]
 ```
 
-Example: The target website `https://example.ccc` has a publicly available profile for `johndoe` that can be access at `https://example.ccc/p/johndoe`. The result is `johndoe` profile that does not include `page not found` and has `your name is:` johndoe
+Example: The target website `https://example.ccc` has a publicly available profile for `johndoe` that can be accessed at `https://example.ccc/p/johndoe`. The result is `johndoe` profile that does not include `page not found` and has `your name is:` johndoe
 
 ```json
 [
@@ -214,5 +214,5 @@ You can add `{username}` to the second detection item for more accuracy as the f
 Detection are tested with my Dedicated Testing System called Macaw before and after pushing them to this GitHub (Some tests are Site Status, Name Checking, Similarity Checking & Alexa Metrics)
 
 ### Contribution
-* Make sure that you have a legit website and has higher Alexa ranking otherwise Macaw will flag it
+* Make sure that you have a legit website and has a higher Alexa ranking otherwise Macaw will flag it
 * Focus on adding more detections to a website (Do not focus on adding more websites with lower detection quality)
