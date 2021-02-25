@@ -2,7 +2,7 @@
 There are 3 types of profiles: `detected`, `unknown`, and `failed`. Each one of these represents a profile on a website. The types are used to determine whether a profile exists or not. Also, determine what information is gathered from the profiles. This referred to `output` tags.
 
 ### Detected
-This means the website was detected with social-analyzer engine. However, this does not mean the profile exists! When a profile is detected, there will be a `rate` (0-100) or `status:good` shown to the user. The higher value is shown, the most likely it's a legit profile.
+This means the website was detected with social-analyzer engine. However, this does not mean the profile exists! When a profile is detected, there will be a `rate:0-100` or `status:good` shown to the user. The higher value is shown, the most likely it's a legit profile.
 
 The `output` tags are `found,link,rate,text,language,title,type`
 
