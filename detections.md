@@ -45,8 +45,8 @@ A detection is term for any detection that <ins>returns true and counted as a hi
 
 ```json
 {
-  "return": "false",
-  "string": "Hello {username}",
+  "return": "true",
+  "string": "resource is available",
   "type": "normal"
 }
 ```
