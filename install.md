@@ -104,6 +104,11 @@ cd social-analyzer
 docker-compose -f docker-compose.yml up --build
 ```
 
+### BlackArch
+```bash
+sudo pacman -S blackarch-social 
+```
+
 ### All other systems (Macos, RPi..)
 ```bash
 pip3 install social-analyzer
