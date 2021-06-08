@@ -1,5 +1,26 @@
 Welcome to the social-analyzer wiki!
 
+### Install
+* [Linux - As python package](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#linux-as-python-package)
+* [Linux - As python script](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#linux-as-python-script)
+* [Linux - As Node WebApp #1](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#linux-as-node-webapp-1)
+* [Linux - As Node WebApp #2](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#linux-as-node-webapp-2)
+* [Linux - As nodejs script #1](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#linux-as-nodejs-script-1)
+* [Linux - As nodejs script #2](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#linux-as-nodejs-script-2)
+* [Windows - As Node WebApp](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#windows-as-node-webapp)
+* [Windows - As python package](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#windows-as-python-package)
+* [Windows - As python script](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#windows-as-python-script)
+* [docker](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#docker)
+* [docker-compose](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#docker-compose)
+* [BlackArch](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#blackarch)
+* [All other systems - Macos, RPi..](https://github.com/qeeqbox/social-analyzer/wiki/install/_edit#all-other-systems-macos-rpi)
+
+### Integration
+* [Integrate as python object](https://github.com/qeeqbox/social-analyzer/wiki/integration#integrate-as-python-object)
+* [Example as object - all websites](https://github.com/qeeqbox/social-analyzer/wiki/integration#example-as-object-all-websites)
+* [Example as object with specific websites, metadata and extraction](https://github.com/qeeqbox/social-analyzer/wiki/integration#example-as-object-with-specific-websites-metadata-and-extraction)
+* [Example as cli](https://github.com/qeeqbox/social-analyzer/wiki/integration#example-as-cli)
+
 ### Profiles
 * [Types of profiles](https://github.com/qeeqbox/social-analyzer/wiki/profiles#types-of-profiles)
 * [Web App profiles example](https://github.com/qeeqbox/social-analyzer/wiki/profiles#web-app-profiles-examples)
