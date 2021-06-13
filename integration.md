@@ -2,13 +2,12 @@
 In version 0.28 and up, you can integrate social-analyzer with your favorite OSINT platforms, feeds or in-house built systems. That done by using either `run_as_object` or `run_as_cli` functions from the SocialAnalyzer class in the python package. 
 
 `
-run_as_object(self, cli=True, logs_dir='', extract=False, filter='good', headers={}, list=False, metadata=False, method='all', mode='fast', options='', output='pretty', profiles='detected', silent=False, timeout=False, trim=False, username='', websites='all') 
+run_as_object(self, cli=False, gui=False, logs_dir='', extract=False, filter='good', headers={}, list=False, metadata=False, method='all', mode='fast', options='', output='pretty', profiles='detected', silent=False, timeout=False, trim=False, username='', websites='all') 
 `
 
 
 
 ```
-boolean     cli        Turn this CLI on
 string      username   E.g. johndoe, john_doe or johndoe9999
 string      websites   Website or websites separated by space E.g. youtube, tiktok or tumblr
 string      mode       Analysis mode E.g.fast -> FindUserProfilesFast, slow -> FindUserProfilesSlow or special -> FindUserProfilesSpecial
@@ -25,6 +24,8 @@ string      headers    Headers as dict
 string      logs_dir   Change logs directory
 int         timeout    Change timeout between each request
 boolean     silent     Disable output to screen
+boolean     cli        Reserved for a cli (Not needed)
+boolean     gui        Reserved for a gui (Not implemented)
 ```
 
 Install the python package, then import the module `social-analyzer`. Remember, this module has `-`, so you can use `__import__` or `import_module` from `importlib`. 
