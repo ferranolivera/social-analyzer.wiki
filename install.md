@@ -3,6 +3,8 @@
 sudo apt-get update
 sudo apt-get install python3 python3-pip
 pip3 install social-analyzer
+social-analyzer --username "johndoe" --metadata
+#or
 python3 -m social-analyzer --username "johndoe" --metadata
 ```
 
@@ -114,5 +116,7 @@ sudo pacman -S blackarch-social
 ### All other systems (Macos, RPi..)
 ```bash
 pip3 install social-analyzer
-python3 -m social-analyzer --cli --username "johndoe" --metadata
+social-analyzer --username "johndoe" --metadata
+#or
+python3 -m social-analyzer --username "johndoe" --metadata
 ```
