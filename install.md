@@ -3,7 +3,7 @@
 sudo apt-get update
 sudo apt-get install python3 python3-pip
 pip3 install social-analyzer
-python3 -m social-analyzer --cli --username "johndoe" --metadata
+python3 -m social-analyzer --username "johndoe" --metadata
 ```
 
 ### Linux (As python script)
@@ -13,7 +13,7 @@ sudo apt-get install git python3 python3-pip
 git clone https://github.com/qeeqbox/social-analyzer
 cd social-analyzer
 pip3 install –r reqs.txt
-python3 app.py social-analyzer --cli --username "johndoe" --metadata
+python3 app.py social-analyzer --username "johndoe" --metadata
 ```
 
 ### Linux (As Node WebApp) #1
@@ -46,7 +46,7 @@ sudo add-apt-repository ppa:mozillateam/ppa -y
 sudo apt-get install -y firefox-esr tesseract-ocr git nodejs npm
 git clone https://github.com/qeeqbox/social-analyzer.git
 cd social-analyzer
-nodejs app.js --cli --username "johndoe" --metadata
+nodejs app.js --username "johndoe" --metadata
 ```
 
 ### Linux (As nodejs script) #2
@@ -55,7 +55,7 @@ sudo apt-get update
 sudo apt-get install -y firefox-esr tesseract-ocr git nodejs npm
 sudo git clone https://github.com/qeeqbox/social-analyzer.git
 cd social-analyzer
-nodejs app.js --cli --username "johndoe" --metadata
+nodejs app.js --username "johndoe" --metadata
 ```
 
 ### Windows (As Node WebApp)
@@ -73,7 +73,7 @@ npm start
 Download & Install https://www.python.org/downloads/
 Download & Extract https://github.com/qeeqbox/social-analyzer/archive/main.zip
 pip3 install social-analyzer
-python3 -m social-analyzer --cli --username "johndoe" --metadata
+python3 -m social-analyzer --username "johndoe" --metadata
 ```
 
 ### Windows (As python script)
@@ -82,8 +82,8 @@ Download & Install https://www.python.org/downloads/
 Download & Extract https://github.com/qeeqbox/social-analyzer/archive/main.zip
 git clone https://github.com/qeeqbox/social-analyzer
 cd social-analyzer
-pip3 install –r reqs.txt
-python3 app.py social-analyzer --cli --username "johndoe" --metadata
+pip3 install –r requirements.txt
+python3 app.py social-analyzer --username "johndoe" --metadata
 ```
 
 ### docker
