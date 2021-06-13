@@ -1,8 +1,6 @@
 ### Python & NodeJS CLI
 The Python & NodeJS CLI are almost identical. They both produce similar results except how scraping from profiles is being handled. Both of them are limited to `FindUserProflesFast`.
 
-* `cli` enables the CLI
-* * `--cli`
 * `username` Any sort of string
 * * `--username "johndoe9999"`
 * * `--username "john doe 9999"`
@@ -31,7 +29,7 @@ The Python & NodeJS CLI are almost identical. They both produce similar results 
 
 ### NodeJS CLI Example
 ```
-$ node app.js --cli --mode "fast" --username "johndoe" --websites "youtube pinterest tumblr" --output "pretty"
+$ node app.js --username "johndoe" --websites "youtube pinterest tumblr" --output "pretty"
 [!] Detections are updated every often, make sure to get the most updated ones
 [Good] NodeJS Version Check
 [Checking] pinterest.com
@@ -71,7 +69,7 @@ $ node app.js --cli --mode "fast" --username "johndoe" --websites "youtube pinte
 
 ### Python CLI Example
 ```
-python3 app.py --cli --mode "fast" --username "johndoe" --websites "youtube pinterest tumblr" --output "pretty"
+python3 app.py --username "johndoe" --websites "youtube pinterest tumblr" --output "pretty"
 [!] Detections are updated every often, make sure to get the most updated ones
 [Checking] youtube.com
 [Checking] tumblr.com
