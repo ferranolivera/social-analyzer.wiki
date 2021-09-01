@@ -26,7 +26,7 @@ sudo add-apt-repository ppa:mozillateam/ppa -y
 sudo apt-get install -y firefox-esr tesseract-ocr git nodejs npm
 git clone https://github.com/qeeqbox/social-analyzer.git
 cd social-analyzer
-npm install
+npm ci
 npm start
 ```
 
@@ -36,7 +36,7 @@ sudo apt-get update
 sudo apt-get install -y firefox-esr tesseract-ocr git nodejs npm
 sudo git clone https://github.com/qeeqbox/social-analyzer.git
 cd social-analyzer
-npm install
+npm ci
 npm start
 ```
 
@@ -66,7 +66,7 @@ Download & Install firefox esr (Extended Support Release) from https://www.mozil
 Download & Install https://nodejs.org/en/download/
 Download & Extract https://github.com/qeeqbox/social-analyzer/archive/main.zip
 cd social-analyzer
-npm install
+npm ci
 npm start
 ```
 
