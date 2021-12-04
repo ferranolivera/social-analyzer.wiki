@@ -99,13 +99,22 @@ docker build -t social-analyzer . && docker run -p 9005:9005 -it social-analyzer
 
 ### docker-compose
 ```bash
+# Install updates, docker-compose and project
 sudo apt-get update
 sudo apt-get install -y docker.io git curl
-sudo curl -L "https://github.com/docker/compose/releases/download/1.26.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 sudo chmod +x /usr/local/bin/docker-compose
 git clone https://github.com/qeeqbox/social-analyzer.git
 cd social-analyzer
+
+# Default deployment (2 CPU cores)
 docker-compose -f docker-compose.yml up --build
+
+# Deploy and use all available CPU cores
+echo "CPU_CORES=`nproc`" > .env ; docker-compose -f docker-compose.yml up --build
+
+# Deploy and use only some CPU cores (if more than 4)
+echo "CPU_CORES=4" > .env ; docker-compose -f docker-compose.yml up --build
 ```
 
 ### BlackArch
