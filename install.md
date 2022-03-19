@@ -14,7 +14,7 @@ sudo apt-get update
 sudo apt-get install git python3 python3-pip
 git clone https://github.com/qeeqbox/social-analyzer
 cd social-analyzer
-pip3 install –r requirements.txt
+pip3 install -r requirements.txt
 python3 app.py social-analyzer --username "johndoe" --metadata
 ```
 
@@ -84,7 +84,7 @@ Download & Install https://www.python.org/downloads/
 Download & Extract https://github.com/qeeqbox/social-analyzer/archive/main.zip
 git clone https://github.com/qeeqbox/social-analyzer
 cd social-analyzer
-pip3 install –r requirements.txt
+pip3 install -r requirements.txt
 python3 app.py social-analyzer --username "johndoe" --metadata
 ```
 
